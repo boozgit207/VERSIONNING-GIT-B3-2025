@@ -1,0 +1,20 @@
+name: Deploy Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Début
+        run: echo "Début du déploiement"
+
+      - name: Afficher secret
+        run: echo "Token = ${{ secrets.DEPLOY_TOKEN }}"
+
+      - name: Fin
+        run: echo "Déploiement terminé par FONKOU OUMBE Booz Melki"
